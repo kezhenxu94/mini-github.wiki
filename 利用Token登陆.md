@@ -6,6 +6,7 @@
 * 当你需要访问那些使用了单点登录(SSO)的组织(organization)如 Apache 的内容时
 
 ## 获取Token
+[如何创建token](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line#creating-a-token)
 
 1. 进入[Token菜单](https://github.com/settings/tokens)：`Settings->Developer Settings->Personal Access Tokens`
 2. 生成新Token：`Generate new token`
